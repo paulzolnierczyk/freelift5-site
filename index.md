@@ -16,6 +16,6 @@ on each side of the bar, your warm-ups and your rest.
 - History, charts and a lighter restart after time off
 - No account, no ads, no tracking: everything stays on your phone
 
-Coming to the App Store; Google Play to follow.
+Available on the [App Store](https://apps.apple.com/us/app/freelift5/id6817997370); Google Play to follow.
 
 [Support](support/) · [Privacy policy](privacy/) · [Terms of use](terms/)
